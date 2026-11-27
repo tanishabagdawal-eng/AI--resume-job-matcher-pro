@@ -1,0 +1,28 @@
+Aarav Mehta
+Python Developer
+
+Email: aarav.mehta@example.com
+Phone: 9000000001
+Location: Dehradun, India
+
+CAREER OBJECTIVE
+Entry-level Python developer interested in building reliable backend applications and REST APIs.
+
+EDUCATION
+BCA, Example University, 2025-2028
+
+TECHNICAL SKILLS
+Python, Flask, SQL, MySQL, REST API, Git, GitHub, Data Structures, OOP, HTML, CSS
+
+PROJECTS
+Library Management API
+Built a Flask REST API to manage books and member records. Used MySQL for persistent storage and Git for version control.
+
+Expense Tracker
+Created a Python application to record expenses and generate monthly summaries.
+
+EXPERIENCE
+Academic and personal projects; no full-time industry experience.
+
+SOFT SKILLS
+Problem solving, communication, teamwork.

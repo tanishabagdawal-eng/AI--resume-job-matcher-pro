@@ -1,0 +1,28 @@
+Ishita Kapoor
+Frontend Web Developer
+
+Email: ishita.kapoor@example.com
+Phone: 9000000004
+Location: Jaipur, India
+
+SUMMARY
+Frontend developer focused on accessible and responsive web interfaces.
+
+EDUCATION
+BCA, Example College, 2024-2027
+
+SKILLS
+HTML, CSS, JavaScript, React, Git, GitHub, REST API, Node.js, Express, UI Design, Problem Solving
+
+PROJECTS
+Event Registration Website
+Built a responsive React interface with event listings, registration forms and REST API integration.
+
+Personal Portfolio
+Created a mobile-friendly portfolio using HTML, CSS and JavaScript.
+
+EXPERIENCE
+Freelance practice and academic projects.
+
+SOFT SKILLS
+Communication, collaboration, attention to detail.

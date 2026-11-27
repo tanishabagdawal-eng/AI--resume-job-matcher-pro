@@ -1,0 +1,28 @@
+Ananya Sharma
+Junior Data Analyst
+
+Email: ananya.sharma@example.com
+Phone: 9000000002
+Location: Haldwani, India
+
+SUMMARY
+BCA student interested in extracting insights from structured datasets and creating clear visual reports.
+
+EDUCATION
+BCA, Example Institute, 2025-2028
+
+SKILLS
+Python, SQL, Excel, Pandas, NumPy, Power BI, Tableau, Data Analysis, Data Visualization, Matplotlib
+
+PROJECTS
+Retail Sales Analysis
+Cleaned sales data using Pandas and NumPy, analyzed monthly revenue trends, and created a Power BI dashboard.
+
+Student Performance Report
+Used Excel and Python to summarize marks, attendance and subject-wise performance.
+
+EXPERIENCE
+Academic projects and coursework.
+
+SOFT SKILLS
+Communication, analytical thinking, problem solving.

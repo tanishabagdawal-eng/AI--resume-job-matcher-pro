@@ -1,0 +1,28 @@
+Kabir Singh
+Software Developer Candidate
+
+Email: kabir.singh@example.com
+Phone: 9000000005
+Location: Chandigarh, India
+
+OBJECTIVE
+Seeking an entry-level software developer role to apply programming and problem-solving skills.
+
+EDUCATION
+BCA, North Valley College, 2025-2028
+
+TECHNICAL SKILLS
+Java, Python, C++, Data Structures, Algorithms, SQL, OOP, Git, Linux, Problem Solving
+
+PROJECTS
+Inventory Management System
+Developed a console-based inventory system using Java and SQL concepts to manage products and stock.
+
+Algorithm Practice Toolkit
+Implemented sorting and searching algorithms in C++ and compared their time complexity.
+
+EXPERIENCE
+Academic projects.
+
+SOFT SKILLS
+Teamwork, logical reasoning, communication.

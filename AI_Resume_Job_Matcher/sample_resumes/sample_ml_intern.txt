@@ -1,0 +1,28 @@
+Rohan Verma
+Machine Learning Intern Candidate
+
+Email: rohan.verma@example.com
+Phone: 9000000003
+Location: Dehradun, India
+
+PROFILE
+Undergraduate student with foundational knowledge of machine learning and natural language processing.
+
+EDUCATION
+BCA in Artificial Intelligence and Data Science, Example University, 2025-2028
+
+TECHNICAL SKILLS
+Python, Machine Learning, Scikit-learn, Pandas, NumPy, NLP, Natural Language Processing, Matplotlib, SQL, Git
+
+PROJECTS
+Customer Churn Prediction
+Prepared data, trained classification models using Scikit-learn, and evaluated performance using precision, recall and F1 score.
+
+Movie Review Sentiment
+Explored NLP preprocessing and text classification on a small review dataset.
+
+EXPERIENCE
+Academic projects.
+
+SOFT SKILLS
+Research, teamwork, problem solving.
